@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Comparison - CELLINFO.com</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>CELLINFO.com</h1>
+                <p>Your Complete Cell Phone Information Hub</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="brands.html">Brands</a></li>
+                    <li><a href="/feature.html">Features</a></li>
+                    <li><a href="comparision.html" class="active">Compare</a></li>
+                    <li><a href="contact Us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section" style="padding: 120px 0 80px; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: #2d3436; margin-bottom: 3rem; font-weight: 600;">Phone Comparison</h2>
+            
+            <!-- Comparison Type Selection -->
+            <div class="comparison-tabs" style="text-align: center; margin-bottom: 3rem;">
+                <button class="tab-btn active" onclick="showComparison('same-brand')">Same Brand Comparison</button>
+                <button class="tab-btn" onclick="showComparison('different-brands')">Different Brands Comparison</button>
+            </div>
+
+            <!-- Same Brand Comparison (Samsung) -->
+            <div id="same-brand" class="comparison-content">
+                <h3 style="text-align: center; color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem;">Samsung Galaxy Series Comparison</h3>
+                <div class="table-container" style="overflow-x: auto;">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Galaxy S24 Ultra</th>
+                                <th>Galaxy S24+</th>
+                                <th>Galaxy S24</th>
+                                <th>Galaxy A54 5G</th>
+                                <th>Galaxy Z Fold5</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Display Size</strong></td>
+                                <td>6.8" Dynamic AMOLED 2X</td>
+                                <td>6.7" Dynamic AMOLED 2X</td>
+                                <td>6.2" Dynamic AMOLED 2X</td>
+                                <td>6.4" Super AMOLED</td>
+                                <td>7.6" Foldable AMOLED</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Resolution</strong></td>
+                                <td>3120 x 1440</td>
+                                <td>3120 x 1440</td>
+                                <td>2340 x 1080</td>
+                                <td>2340 x 1080</td>
+                                <td>2176 x 1812</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Processor</strong></td>
+                                <td>Snapdragon 8 Gen 3</td>
+                                <td>Snapdragon 8 Gen 3</td>
+                                <td>Snapdragon 8 Gen 3</td>
+                                <td>Exynos 1380</td>
+                                <td>Snapdragon 8 Gen 2</td>
+                            </tr>
+                            <tr>
+                                <td><strong>RAM</strong></td>
+                                <td>12GB</td>
+                                <td>12GB</td>
+                                <td>8GB</td>
+                                <td>6GB/8GB</td>
+                                <td>12GB</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Storage</strong></td>
+                                <td>256GB/512GB/1TB</td>
+                                <td>256GB/512GB</td>
+                                <td>128GB/256GB</td>
+                                <td>128GB/256GB</td>
+                                <td>256GB/512GB/1TB</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Main Camera</strong></td>
+                                <td>200MP + 50MP + 10MP + 12MP</td>
+                                <td>50MP + 10MP + 12MP</td>
+                                <td>50MP + 10MP + 12MP</td>
+                                <td>50MP + 12MP + 5MP</td>
+                                <td>50MP + 10MP + 12MP</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Front Camera</strong></td>
+                                <td>12MP</td>
+                                <td>12MP</td>
+                                <td>12MP</td>
+                                <td>32MP</td>
+                                <td>10MP + 4MP</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Battery</strong></td>
+                                <td>5000mAh</td>
+                                <td>4900mAh</td>
+                                <td>4000mAh</td>
+                                <td>5000mAh</td>
+                                <td>4400mAh</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Charging</strong></td>
+                                <td>45W Wired, 15W Wireless</td>
+                                <td>45W Wired, 15W Wireless</td>
+                                <td>25W Wired, 15W Wireless</td>
+                                <td>25W Wired</td>
+                                <td>25W Wired, 15W Wireless</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Water Resistance</strong></td>
+                                <td>IP68</td>
+                                <td>IP68</td>
+                                <td>IP68</td>
+                                <td>IP67</td>
+                                <td>IPX8</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Operating System</strong></td>
+                                <td>Android 14</td>
+                                <td>Android 14</td>
+                                <td>Android 14</td>
+                                <td>Android 13</td>
+                                <td>Android 13</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Price (USD)</strong></td>
+                                <td>$1,299</td>
+                                <td>$999</td>
+                                <td>$799</td>
+                                <td>$449</td>
+                                <td>$1,799</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Different Brands Comparison -->
+            <div id="different-brands" class="comparison-content" style="display: none;">
+                <h3 style="text-align: center; color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem;">Cross-Brand Premium Phones Comparison</h3>
+                <div class="table-container" style="overflow-x: auto;">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Samsung S24 Ultra</th>
+                                <th>iPhone 15 Pro Max</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Brand</strong></td>
+                                <td>Samsung</td>
+                                <td>Apple</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Display Size</strong></td>
+                                <td>6.8" Dynamic AMOLED 2X</td>
+                                <td>6.7" Super Retina XDR</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Resolution</strong></td>
+                                <td>3120 x 1440</td>
+                                <td>2796 x 1290</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Processor</strong></td>
+                                <td>Snapdragon 8 Gen 3</td>
+                                <td>A17 Pro</td>
+                            </tr>
+                            <tr>
+                                <td><strong>RAM</strong></td>
+                                <td>12GB</td>
+                                <td>8GB</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Storage</strong></td>
+                                <td>256GB/512GB/1TB</td>
+                                <td>256GB/512GB/1TB</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Main Camera</strong></td>
+                                <td>200MP + 50MP + 10MP + 12MP</td>
+                                <td>48MP + 12MP + 12MP</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Front Camera</strong></td>
+                                <td>12MP</td>
+                                <td>12MP</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Battery</strong></td>
+                                <td>5000mAh</td>
+                                <td>4422mAh</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Charging</strong></td>
+                                <td>45W Wired, 15W Wireless</td>
+                                <td>27W Wired, 15W Wireless</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Water Resistance</strong></td>
+                                <td>IP68</td>
+                                <td>IP68</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Operating System</strong></td>
+                                <td>Android 14</td>
+                                <td>iOS 17</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Special Features</strong></td>
+                                <td>S Pen, 100x Space Zoom</td>
+                                <td>Action Button, USB-C</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Price (USD)</strong></td>
+                                <td>$1,299</td>
+                                <td>$1,199</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Comparison Summary -->
+            <div class="comparison-summary" style="margin-top: 3rem; padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: #6c5ce7; margin-bottom: 1.5rem; text-align: center;">Comparison Summary</h3>
+                <div class="summary-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div class="summary-card">
+                        <h4 style="color: #2d3436; margin-bottom: 1rem;">Best Overall Performance</h4>
+                        <p style="color: #636e72;">Samsung Galaxy S24 Ultra leads with its powerful Snapdragon 8 Gen 3 processor and 12GB RAM, making it ideal for heavy multitasking and gaming.</p>
+                    </div>
+                    <div class="summary-card">
+                        <h4 style="color: #2d3436; margin-bottom: 1rem;">Best Camera System</h4>
+                        <p style="color: #636e72;">Samsung S24 Ultra's 200MP main camera with 100x Space Zoom offers unparalleled photography capabilities, especially for long-range shots.</p>
+                    </div>
+                    <div class="summary-card">
+                        <h4 style="color: #2d3436; margin-bottom: 1rem;">Best Value for Money</h4>
+                        <p style="color: #636e72;">Samsung Galaxy A54 5G provides excellent features at a mid-range price point, offering great performance without breaking the bank.</p>
+                    </div>
+                    <div class="summary-card">
+                        <h4 style="color: #2d3436; margin-bottom: 1rem;">Most Innovative Design</h4>
+                        <p style="color: #636e72;">Samsung Galaxy Z Fold5's foldable design revolutionizes smartphone usage, offering tablet-like experience in a phone form factor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CELLINFO.com</h3>
+                    <p>Your trusted source for cell phone information since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="brands.html">Brands</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="comparison.html">Compare</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: webmaster@cellinfo.com</p>
+                    <p>Phone: +001-28272300</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CELLINFO.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showComparison(type) {
+            // Hide all comparison content
+            const contents = document.querySelectorAll('.comparison-content');
+            contents.forEach(content => {
+                content.style.display = 'none';
+            });
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected content and activate tab
+            document.getElementById(type).style.display = 'block';
+            event.target.classList.add('active');
+        }
+
+        // Add tab button styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .tab-btn {
+                background: linear-gradient(135deg, #6c5ce7, #74b9ff);
+                color: white;
+                border: none;
+                padding: 1rem 2rem;
+                margin: 0 0.5rem;
+                border-radius: 25px;
+                font-weight: 600;
+                cursor: pointer;
+                transition: all 0.3s ease;
+            }
+            
+            .tab-btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+            }
+            
+            .tab-btn.active {
+                background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+                box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

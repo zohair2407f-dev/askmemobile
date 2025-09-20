@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Features - CELLINFO.com</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>CELLINFO.com</h1>
+                <p>Your Complete Cell Phone Information Hub</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="brands.html">Brands</a></li>
+                    <li><a href="features.html" class="active">Features</a></li>
+                    <li><a href="comparision.html">Compare</a></li>
+                    <li><a href="contact Us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features-main" style="padding: 120px 0 80px; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: #2d3436; margin-bottom: 3rem; font-weight: 600;">Cell Phone Features Guide</h2>
+            
+            <!-- Feature Categories -->
+            <div class="feature-categories" style="text-align: center; margin-bottom: 3rem;">
+                <button class="category-btn active" onclick="showCategory('display')">Display</button>
+                <button class="category-btn" onclick="showCategory('camera')">Camera</button>
+                <button class="category-btn" onclick="showCategory('performance')">Performance</button>
+                <button class="category-btn" onclick="showCategory('battery')">Battery</button>
+                <button class="category-btn" onclick="showCategory('connectivity')">Connectivity</button>
+            </div>
+
+            <!-- Display Features -->
+            <div id="display" class="feature-category">
+                <h3 style="color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem; text-align: center;">Display Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Screen Size</h3>
+                        <p>Ranges from compact 4.7" to large 7.6" displays. Choose based on your usage - larger screens for media consumption, smaller for one-handed use.</p>
+                        <div class="feature-examples">
+                            <strong>Examples:</strong><br>
+                            • iPhone SE: 4.7"<br>
+                            • Samsung S24: 6.2"<br>
+                            • Samsung S24 Ultra: 6.8"
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔆</div>
+                        <h3>Display Technology</h3>
+                        <p>AMOLED, OLED, and LCD technologies offer different color accuracy, brightness, and power consumption characteristics.</p>
+                        <div class="feature-examples">
+                            <strong>Types:</strong><br>
+                            • AMOLED: Vibrant colors<br>
+                            • OLED: True blacks<br>
+                            • LCD: Cost-effective
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📐</div>
+                        <h3>Resolution</h3>
+                        <p>Higher resolution means sharper images. Common resolutions include HD, FHD, QHD, and 4K displays.</p>
+                        <div class="feature-examples">
+                            <strong>Common Resolutions:</strong><br>
+                            • HD: 1280x720<br>
+                            • FHD: 1920x1080<br>
+                            • QHD: 2560x1440
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Refresh Rate</h3>
+                        <p>Higher refresh rates (90Hz, 120Hz) provide smoother scrolling and better gaming experience.</p>
+                        <div class="feature-examples">
+                            <strong>Refresh Rates:</strong><br>
+                            • Standard: 60Hz<br>
+                            • High: 90Hz<br>
+                            • Ultra: 120Hz+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Camera Features -->
+            <div id="camera" class="feature-category" style="display: none;">
+                <h3 style="color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem; text-align: center;">Camera Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📸</div>
+                        <h3>Megapixel Count</h3>
+                        <p>Higher megapixels don't always mean better photos. Sensor size and image processing are equally important.</p>
+                        <div class="feature-examples">
+                            <strong>Common MP Counts:</strong><br>
+                            • 12MP: iPhone standard<br>
+                            • 48MP: High resolution<br>
+                            • 108MP: Ultra high-res
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Optical Zoom</h3>
+                        <p>True optical zoom provides better quality than digital zoom by physically moving lens elements.</p>
+                        <div class="feature-examples">
+                            <strong>Zoom Types:</strong><br>
+                            • 2x: Portrait mode<br>
+                            • 3x: Close-up shots<br>
+                            • 10x+: Long-range
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌙</div>
+                        <h3>Night Mode</h3>
+                        <p>Advanced night photography using multiple exposures and AI processing for better low-light photos.</p>
+                        <div class="feature-examples">
+                            <strong>Features:</strong><br>
+                            • Multi-frame processing<br>
+                            • AI enhancement<br>
+                            • Long exposure simulation
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎥</div>
+                        <h3>Video Recording</h3>
+                        <p>4K video recording, stabilization, and slow-motion capabilities for professional-quality videos.</p>
+                        <div class="feature-examples">
+                            <strong>Video Features:</strong><br>
+                            • 4K@60fps recording<br>
+                            • Optical stabilization<br>
+                            • 240fps slow-motion
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance Features -->
+            <div id="performance" class="feature-category" style="display: none;">
+                <h3 style="color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem; text-align: center;">Performance Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Processor</h3>
+                        <p>The brain of your phone. Flagship processors offer better performance for gaming and multitasking.</p>
+                        <div class="feature-examples">
+                            <strong>Popular Processors:</strong><br>
+                            • Snapdragon 8 Gen 3<br>
+                            • Apple A17 Pro<br>
+                            • Exynos 2400
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💾</div>
+                        <h3>RAM</h3>
+                        <p>More RAM allows for better multitasking and smoother app switching. Essential for power users.</p>
+                        <div class="feature-examples">
+                            <strong>RAM Sizes:</strong><br>
+                            • 4GB: Basic usage<br>
+                            • 8GB: Standard<br>
+                            • 12GB+: High-end
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💿</div>
+                        <h3>Storage</h3>
+                        <p>Internal storage for apps, photos, and files. Consider your usage patterns when choosing capacity.</p>
+                        <div class="feature-examples">
+                            <strong>Storage Options:</strong><br>
+                            • 64GB: Light users<br>
+                            • 128GB: Average users<br>
+                            • 256GB+: Heavy users
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎮</div>
+                        <h3>Gaming Performance</h3>
+                        <p>High refresh rate displays and powerful GPUs provide smooth gaming experiences.</p>
+                        <div class="feature-examples">
+                            <strong>Gaming Features:</strong><br>
+                            • 120Hz displays<br>
+                            • Ray tracing support<br>
+                            • Cooling systems
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Battery Features -->
+            <div id="battery" class="feature-category" style="display: none;">
+                <h3 style="color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem; text-align: center;">Battery Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔋</div>
+                        <h3>Battery Capacity</h3>
+                        <p>Measured in mAh, higher capacity generally means longer battery life, but efficiency matters too.</p>
+                        <div class="feature-examples">
+                            <strong>Capacity Ranges:</strong><br>
+                            • 3000mAh: Compact phones<br>
+                            • 4000mAh: Standard<br>
+                            • 5000mAh+: Long-lasting
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Fast Charging</h3>
+                        <p>Quick charging technologies that can power up your phone in minutes instead of hours.</p>
+                        <div class="feature-examples">
+                            <strong>Charging Speeds:</strong><br>
+                            • 15W: Standard<br>
+                            • 25W: Fast<br>
+                            • 45W+: Ultra-fast
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔌</div>
+                        <h3>Wireless Charging</h3>
+                        <p>Convenient charging without cables using Qi wireless charging technology.</p>
+                        <div class="feature-examples">
+                            <strong>Wireless Features:</strong><br>
+                            • Qi standard<br>
+                            • Reverse charging<br>
+                            • MagSafe compatibility
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔋</div>
+                        <h3>Battery Optimization</h3>
+                        <p>Smart power management features that extend battery life through intelligent usage patterns.</p>
+                        <div class="feature-examples">
+                            <strong>Optimization Features:</strong><br>
+                            • Adaptive brightness<br>
+                            • Background app limits<br>
+                            • Power saving modes
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Connectivity Features -->
+            <div id="connectivity" class="feature-category" style="display: none;">
+                <h3 style="color: #6c5ce7; margin-bottom: 2rem; font-size: 1.8rem; text-align: center;">Connectivity Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📶</div>
+                        <h3>5G Connectivity</h3>
+                        <p>Next-generation cellular technology offering faster speeds and lower latency for mobile internet.</p>
+                        <div class="feature-examples">
+                            <strong>5G Benefits:</strong><br>
+                            • Ultra-fast speeds<br>
+                            • Low latency<br>
+                            • Better coverage
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📡</div>
+                        <h3>Wi-Fi Standards</h3>
+                        <p>Wi-Fi 6 and Wi-Fi 6E provide faster wireless internet speeds and better efficiency.</p>
+                        <div class="feature-examples">
+                            <strong>Wi-Fi Types:</strong><br>
+                            • Wi-Fi 5: Standard<br>
+                            • Wi-Fi 6: Fast<br>
+                            • Wi-Fi 6E: Latest
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔗</div>
+                        <h3>Bluetooth</h3>
+                        <p>Wireless connectivity for headphones, speakers, and other accessories. Bluetooth 5.0+ offers better range and speed.</p>
+                        <div class="feature-examples">
+                            <strong>Bluetooth Features:</strong><br>
+                            • Audio streaming<br>
+                            • File transfer<br>
+                            • Device pairing
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📍</div>
+                        <h3>GPS & Navigation</h3>
+                        <p>Global positioning system for navigation, location services, and fitness tracking.</p>
+                        <div class="feature-examples">
+                            <strong>GPS Features:</strong><br>
+                            • Real-time navigation<br>
+                            • Fitness tracking<br>
+                            • Location sharing
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CELLINFO.com</h3>
+                    <p>Your trusted source for cell phone information since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="brands.html">Brands</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="comparison.html">Compare</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: webmaster@cellinfo.com</p>
+                    <p>Phone: +001-28272300</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CELLINFO.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showCategory(category) {
+            // Hide all categories
+            const categories = document.querySelectorAll('.feature-category');
+            categories.forEach(cat => {
+                cat.style.display = 'none';
+            });
+            
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected category and activate button
+            document.getElementById(category).style.display = 'block';
+            event.target.classList.add('active');
+        }
+
+        // Add category button styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .category-btn {
+                background: linear-gradient(135deg, #6c5ce7, #74b9ff);
+                color: white;
+                border: none;
+                padding: 1rem 2rem;
+                margin: 0 0.5rem;
+                border-radius: 25px;
+                font-weight: 600;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                font-size: 1rem;
+            }
+            
+            .category-btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+            }
+            
+            .category-btn.active {
+                background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+                box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+            }
+            
+            .feature-examples {
+                background: #f8f9fa;
+                padding: 1rem;
+                border-radius: 8px;
+                margin-top: 1rem;
+                font-size: 0.9rem;
+                color: #636e72;
+            }
+            
+            @media (max-width: 768px) {
+                .category-btn {
+                    padding: 0.75rem 1.5rem;
+                    margin: 0.25rem;
+                    font-size: 0.9rem;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
